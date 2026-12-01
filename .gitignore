@@ -125,3 +125,13 @@ configdata/mysubscription.json
 
 log/*
 realm/*
+
+# >>> gadriel-code-security >>>
+.security/state/
+.security/audit/
+.security/metrics/
+.security/logs/
+.security/cache/
+.security/backups/
+# <<< gadriel-code-security <<<
+.security/
