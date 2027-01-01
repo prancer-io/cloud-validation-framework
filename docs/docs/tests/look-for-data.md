@@ -9,7 +9,7 @@ Open a terminal and start the `mongo` shell client, then select the default `val
     mongo
     use validator
 
-Refer to the [MongoDB Shell client](https://docs.mongodb.com/manual/mongo/) documentation page for more information on how to use the tool.
+Refer to the [MongoDB Shell client](https://www.mongodb.com/docs/mongodb-shell/) documentation page for more information on how to use the tool.
 
 # List the different collections
 
